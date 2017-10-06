@@ -13,7 +13,7 @@ ClipFlair is a European-funded project for foreign language learning through int
 * Revoicing refers to any interaction between speech and image, such as dubbing, audio description, karaoke singing and reciting.
 * Captioning refers to any interaction between writing and image, such as conventional subtitling, same language subtitling, transcription, video annotations and comments.
 
-also see: [Overview](https://github.com/Zoomicon/ClipFlair/wiki/1.-Overview), Aims & Objectives, [Consortium](https://github.com/Zoomicon/ClipFlair/wiki/3.-Consortium)
+also see: [Overview](https://github.com/Zoomicon/ClipFlair/wiki/1.-Overview), [Aims & Objectives](https://github.com/Zoomicon/ClipFlair/wiki/2.-Aims-&-Objectives), [Consortium](https://github.com/Zoomicon/ClipFlair/wiki/3.-Consortium)
 
 ----
 
