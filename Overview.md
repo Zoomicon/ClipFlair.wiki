@@ -8,4 +8,4 @@ The innovative character of ClipFlair is twofold:
 
 » it introduces revoicing as an activity for foreign language learning and
 
-» the activities will be offered online through a social networking web platform.
+» the activities are offered online through a social networking web platform.
