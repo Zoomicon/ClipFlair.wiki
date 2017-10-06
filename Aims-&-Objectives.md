@@ -1,4 +1,4 @@
-# Aims
+## Aims
 
 ClipFlair aims to counter the factors that discourage Foreign Language Learning (FLL) by providing a motivating, easily accessible application for foreign-language learning through revoicing (including dubbing, audio description, karaoke singing and reciting) and captioning (including subtitling, and video annotations).
 According to the evaluation report for LeViS, learners did not only consolidate and improve their linguistic skills, they were also very enthusiastic because of the innovative nature of the subtitling activities.
@@ -8,7 +8,7 @@ expanding the ways to interact with video-clips and offering ready-to-use revoic
 promoting an ever growing library of activities;
 and establishing a community of authors;
 
-# Objectives
+## Objectives
 
 ClipFlair’s objectives are to:
 
