@@ -5,5 +5,7 @@ One way of working with AV material in a productive and motivating way is to ask
 ClipFlair will develop exercises and activities, framed in lesson plans, which will enable FL learners to practice all four skills: writing, speaking, listening and reading.
 
 The innovative character of ClipFlair is twofold:
+
 » it introduces revoicing as an activity for foreign language learning and
+
 » the activities will be offered online through a social networking web platform.
