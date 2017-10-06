@@ -1,5 +1,7 @@
 ClipFlair Studio - http://studio.clipflair.net (Silverlight app)
+
 ClipFlair Gallery - http://gallery.clipflair.net (Activity, Video and Image galleries)
+
 ClipFlair Social Network - http://social.clipflair.net
 
 ClipFlair is a European-funded project for foreign language learning through interactive revoicing and captioning of clips.
@@ -10,20 +12,32 @@ ClipFlair is a European-funded project for foreign language learning through int
 Overview (also see Aims & Objectives, Consortium)
 ----
 ClipFlair Tutorial Videos - http://social.clipflair.net/Pages/Tutorials.aspx
+
 ClipFlair Tutorial Activity - http://studio.clipflair.net/?activity=Tutorial.clipflair
+
 ClipFlair Manual - http://social.clipflair.net/Help/Manual.aspx
+
 ClipFlair FAQ - http://social.clipflair.net/help/faq.aspx
+
 ClipFlair Hints & Tips - http://social.clipflair.net/MonoX/Pages/SocialNetworking/Discussion/dboard/Icb2k32taUStfKL0ATY5GQ/Hints-and-Tips/
+
 ----
 
 If you are interested in our work, please subscribe to our newsletter at http://ClipFlair.net or follow us at:
+
 * Twitter - http://twitter.com/ClipFlair
+
 * Facebook - http://facebook.com/ClipFlair
+
 * SlideShare - http://slideshare.net/ClipFlair
 
+
 Project statistics (old):
+
 * Codeplex - https://clipflair.codeplex.com/stats
+
 * Ohloh - http://www.ohloh.net/p/ClipFlair
+
 
 Samples:
 
