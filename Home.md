@@ -58,5 +58,6 @@ News:
 RSS url: http://social.clipflair.net/Blog/posts/For-language-teachers/?MonoXRssFeed=ClipFlair-For-language-teachers,max=1,titlesOnly=true
 
 
-For Programmers - See Readme.txt:
-https://github.com/Zoomicon/ClipFlair/blob/master/Readme.txt
+For Programmers - See:
+* Readme - https://github.com/Zoomicon/ClipFlair/blob/master/Readme.txt
+* Documentation - https://github.com/Zoomicon/ClipFlair/wiki/5.-Documentation
