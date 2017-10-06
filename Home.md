@@ -49,7 +49,7 @@ Samples:
 
 see [Featured Activities](https://github.com/Zoomicon/ClipFlair/wiki/4.-Featured-Activities)
 
-[image:http://gallery.clipflair.net/activity/image/VisitBritain-CapRev-C1-EN.clipflair.png|http://studio.clipflair.net/?activity=VisitBritain-CapRev-C1-EN.clipflair]
+![http://studio.clipflair.net/?activity=VisitBritain-CapRev-C1-EN.clipflair](http://gallery.clipflair.net/activity/image/VisitBritain-CapRev-C1-EN.clipflair.png)
 
 
 News:
