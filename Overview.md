@@ -1,3 +1,7 @@
+ClipFlair - Foreign Language Learning through Interactive Revoicing and Captioning of Clips
+http://ClipFlair.net
+
+
 ClipFlair Studio - http://studio.clipflair.net (Silverlight app)
 
 ClipFlair Gallery - http://gallery.clipflair.net (Activity, Video and Image galleries)
