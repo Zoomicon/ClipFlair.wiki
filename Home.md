@@ -37,6 +37,8 @@ If you are interested in our work, please subscribe to our newsletter at http://
 
 * SlideShare - http://slideshare.net/ClipFlair
 
+* Vimeo - https://vimeo.com/ClipFlair
+
 
 Project statistics (old):
 
